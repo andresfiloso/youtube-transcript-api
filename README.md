@@ -23,6 +23,22 @@ uvicorn app.main:app --reload
 
 The interactive docs will be available at `http://127.0.0.1:8000/docs`.
 
+## Docker
+
+Build the image:
+
+```bash
+docker build -t youtube-transcript-api .
+```
+
+Run locally:
+
+```bash
+docker run -p 8000:8000 youtube-transcript-api
+```
+
+Railway will automatically use the `Dockerfile` if you deploy this repository as a Docker service. The app listens on `0.0.0.0` and uses the `PORT` environment variable when provided.
+
 ## Endpoints
 
 ### Get transcript
